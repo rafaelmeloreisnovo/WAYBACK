@@ -1,0 +1,194 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s8",
+  "observation_date": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "19c2794dd36f161dcac6eead7acb8e86dc259443",
+  "predecessor_blob": "c312736811cd49e09345832ec524c2a6ee5c0401",
+  "steps": [
+    {
+      "id": "S8-01",
+      "type": "DISTRIBUTION_PACKAGE_DECLARATIONS",
+      "package": "blake3 1.8.1",
+      "sha256_declared": "389a099b34312839e16420d499a9cad9650541715937ffbdd40d36f49e77eeb3",
+      "sources": [
+        "https://index.crates.io/bl/ak/blake3",
+        "https://docs.rs/crate/bao/0.13.1/source/Cargo.lock",
+        "https://deb.debian.org/debian/pool/main/r/rust-blake3/rust-blake3_1.8.1-1.dsc"
+      ],
+      "source_bytes_declared": 205653,
+      "source_sha1_declared": "84b7480d5c025f93e9b81b7ce57fe9d41f5920ad",
+      "debian_patch_sha256_declared": "507e6b49b9549c64d1ca0bb051c8b8c5ca5e3148e71992535e160196347c81ca",
+      "signature_present": true,
+      "signature_verified": false,
+      "archive_bytes_retrieved": false,
+      "download_failure": "DNS resolution failure in local runtime"
+    },
+    {
+      "id": "S8-02",
+      "type": "INDEPENDENT_ARCHIVE_INGESTION",
+      "sources": [
+        "https://snapshot.debian.org/mr/package/rust-blake3/1.8.1-1/srcfiles",
+        "https://snapshot.debian.org/mr/file/84b7480d5c025f93e9b81b7ce57fe9d41f5920ad/info",
+        "https://snapshot.debian.org/mr/file/dd4c1aa8afa9f9d21ab95e76db8c34fd67512073/info",
+        "https://sources.debian.org/data/main/r/rust-blake3/1.8.1-1/.cargo_vcs_info.json",
+        "https://sources.debian.org/data/main/r/rust-blake3/1.8.1-1/debian/changelog"
+      ],
+      "first_seen_utc": "2025-04-10T02:33:13Z",
+      "dsc_sha1_declared": "dd4c1aa8afa9f9d21ab95e76db8c34fd67512073",
+      "vcs_revision": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+      "changelog_utc": "2025-04-09T19:52:18Z",
+      "cache_entries": [
+        {
+          "source": "https://distfiles.icmpv6.org/distfiles/rust/crates/",
+          "file": "blake3-1.8.1.crate",
+          "mtime_display": "2025-04-03 15:19"
+        },
+        {
+          "source": "https://distfiles.icmpv6.org/distfiles/rust/crates/",
+          "file": "blake3-1.8.2.crate",
+          "mtime_display": "2025-04-21 09:22"
+        }
+      ],
+      "other_distributions": [
+        {
+          "source": "https://pkgs.alpinelinux.org/package/v3.23/community/x86_64/blake3-dev",
+          "version": "1.8.2-r1",
+          "build_time_display": "2025-04-27 18:47:21",
+          "packaging_commit": "7b6fe1b1eaedd9ef6f530f0143f9cd56d7b05fc7",
+          "raw_manifest_status": 418
+        },
+        {
+          "source": "https://ftp.rpmfind.net/linux/RPM/mageia/10/aarch64/media/core/release/rust-blake3-devel-1.8.2-1.mga10.noarch.html",
+          "version": "1.8.2-1.mga10",
+          "changelog_date": "2025-05-17"
+        }
+      ],
+      "limits": "Provider first_seen metadata, not an independently verified cryptographic timestamp. Mirror mtimes not publication proofs."
+    },
+    {
+      "id": "S8-03",
+      "type": "FILE_LEVEL_SHA256_CROSSWALK",
+      "method": "SHA256 of UTF-8 GitHub connector file content, custom JS implementation checked against empty string and abc KAT, 2/2. Debian API reported checksums; no raw Debian bytes hashed.",
+      "debian": [
+        {
+          "path": "c/blake3_neon.c",
+          "sha256_declared": "766c91fac5262292cb723d4512ca1652a43f3f7f80a5fedce71533dd7047ede3",
+          "bytes_declared": 13833,
+          "source": "https://sources.debian.org/api/src/rust-blake3/1.8.1-1/c/blake3_neon.c/"
+        },
+        {
+          "path": "src/join.rs",
+          "sha256_declared": "3ef4082a598d222db3877eae0e4c6fc8d1c9434068031d91ba303dbbe5f5ef5e",
+          "bytes_declared": 2926,
+          "source": "https://sources.debian.org/api/src/rust-blake3/1.8.1-1/src/join.rs/"
+        },
+        {
+          "path": "src/hazmat.rs",
+          "sha256_declared": "aec4cf942ad5cd9dc62ada79acfc6cb950c26513889758ecb6604b4485413b8f",
+          "bytes_declared": 28976,
+          "source": "https://sources.debian.org/api/src/rust-blake3/1.8.1-1/src/hazmat.rs/"
+        }
+      ],
+      "rows": [
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "ref": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+          "path": "c/blake3_neon.c",
+          "git_blob": "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "bytes": 13833,
+          "sha256_computed": "766c91fac5262292cb723d4512ca1652a43f3f7f80a5fedce71533dd7047ede3",
+          "debian_checksum_match": true
+        },
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "ref": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+          "path": "src/join.rs",
+          "git_blob": "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "bytes": 2926,
+          "sha256_computed": "3ef4082a598d222db3877eae0e4c6fc8d1c9434068031d91ba303dbbe5f5ef5e",
+          "debian_checksum_match": true
+        },
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "ref": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+          "path": "src/hazmat.rs",
+          "git_blob": "2fd2449dbfede6396fc439b43d1272d8550cc3d5",
+          "bytes": 28970,
+          "sha256_computed": "904134d693096dc2f6c11e7beafc4e9f8f882976af716afee8c728e53d07c259",
+          "debian_checksum_match": false
+        },
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "ref": "3d2992d47ca48a023da9f20dd458d1dadc3ab895",
+          "path": "c/blake3_neon.c",
+          "git_blob": "794ea80f4715c63aa5d8593ad2cf21fe427089a9",
+          "bytes": 13892,
+          "sha256_computed": "67e88d017a82df1b76d5f841e7b7215135a007486ac14c5be1407e1bca5201b0",
+          "debian_checksum_match": false
+        },
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "ref": "3d2992d47ca48a023da9f20dd458d1dadc3ab895",
+          "path": "src/join.rs",
+          "git_blob": "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "bytes": 2926,
+          "sha256_computed": "3ef4082a598d222db3877eae0e4c6fc8d1c9434068031d91ba303dbbe5f5ef5e",
+          "debian_checksum_match": true
+        },
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "ref": "3d2992d47ca48a023da9f20dd458d1dadc3ab895",
+          "path": "src/hazmat.rs",
+          "git_blob": "eb155691c9289227a0c58f9eecac7eb23a05b245",
+          "bytes": 29932,
+          "sha256_computed": "e7f62a675a73c586e5e22086c84d0a4d16cdd62a976ee526c8392b2a18968d77",
+          "debian_checksum_match": false
+        },
+        {
+          "repo": "rafaelmeloreisnovo/BLAKE3",
+          "ref": "a5d22cc69ad5520df44754c528d97f2ae5651acb",
+          "path": "c/blake3_neon.c",
+          "git_blob": "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "bytes": 13833,
+          "sha256_computed": "766c91fac5262292cb723d4512ca1652a43f3f7f80a5fedce71533dd7047ede3",
+          "debian_checksum_match": true
+        },
+        {
+          "repo": "rafaelmeloreisnovo/BLAKE3",
+          "ref": "a5d22cc69ad5520df44754c528d97f2ae5651acb",
+          "path": "src/join.rs",
+          "git_blob": "e42e830efea0261bbd90c1e2c2960fa1c25fff0c",
+          "bytes": 2942,
+          "sha256_computed": "dabf62713755ce6ecef86587b99ed251dfcafdc408934a89049590c6dfc8de66",
+          "debian_checksum_match": false
+        },
+        {
+          "repo": "rafaelmeloreisnovo/BLAKE3",
+          "ref": "a5d22cc69ad5520df44754c528d97f2ae5651acb",
+          "path": "src/hazmat.rs",
+          "git_blob": "eb155691c9289227a0c58f9eecac7eb23a05b245",
+          "bytes": 29932,
+          "sha256_computed": "e7f62a675a73c586e5e22086c84d0a4d16cdd62a976ee526c8392b2a18968d77",
+          "debian_checksum_match": false
+        }
+      ],
+      "historical_hazmat_delta_bytes": 6,
+      "patch_series": [
+        "disable-benches.patch",
+        "fix-build-rs.patch",
+        "add-ref-impl.patch",
+        "relax-deps.patch"
+      ],
+      "patch_series_source": "https://sources.debian.org/data/main/r/rust-blake3/1.8.1-1/debian/patches/series",
+      "hazmat_cause": "UNRESOLVED: connector representation, packaging modification or other source difference; do not infer intentional alteration"
+    }
+  ],
+  "limits": "No plagiarism or censorship claim, no execution of historical programs, no raw archives, no private corpus, no external archive write.",
+  "rollback": "Append-only isolated branch, no main merge; correction by successor.",
+  "next": [
+    "Verify original .crate and Debian tarball bytes and signature in authorized environment.",
+    "Localize hazmat difference using raw byte comparison, inspect patch contents.",
+    "Compare archival source files with dated private NOVOexport implementations."
+  ]
+}
