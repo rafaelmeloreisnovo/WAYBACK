@@ -1,0 +1,208 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s5",
+  "observation_date_utc": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "8e7514819da77a5c4b3e08ba6cdffe85dd9a23c0",
+  "predecessor_blob": "8293833bb40bace549483326ab54abf9f52050af",
+  "method": "Read-only Firecrawl maxAge=0, Software Heritage API rendered JSON body and HTTP status; GitHub REST metadata; no save request; no independent raw byte retrieval",
+  "steps": [
+    {
+      "id": "S5-01",
+      "kind": "ORIGIN_VERSUS_REVISION",
+      "origins": [
+        {
+          "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/rafaelmeloreisnovo/BLAKE3/visits/",
+          "status": 404
+        },
+        {
+          "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/rafaelmeloreisnovo/BLAKE3.git/visits/",
+          "status": 404
+        },
+        {
+          "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/BLAKE3-team/BLAKE3/visits/",
+          "status": 200
+        }
+      ],
+      "revisions": [
+        {
+          "sha": "0df9a09e6b476b6705afd08a22da7356130c5231",
+          "status": 200,
+          "git_committer_utc": "2025-11-25T02:23:37Z",
+          "directory": "0ba97867194ffcbb218f51263833a71783797a78",
+          "note": "PR533 correction; Copilot author, fork account coauthor",
+          "source": "https://archive.softwareheritage.org/api/1/revision/0df9a09e6b476b6705afd08a22da7356130c5231/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "c4a6d89550d7fcd2ff369d850a49e892cd1e7e3f",
+          "status": 200,
+          "git_committer_utc": "2025-11-25T02:25:48Z",
+          "directory": "8f5f644af71892ad92042a43801fdda536a0da10",
+          "note": "PR533 correction; Copilot author, fork account coauthor",
+          "source": "https://archive.softwareheritage.org/api/1/revision/c4a6d89550d7fcd2ff369d850a49e892cd1e7e3f/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "15829f851e45d1327b017be67a7b88d7725bc653",
+          "status": 200,
+          "git_committer_utc": "2025-11-25T02:42:32Z",
+          "directory": "3a1c7b9deefcf414fcae7749335c513119975d83",
+          "note": "PR533 head; gpgsig header present, not verified independently",
+          "source": "https://archive.softwareheritage.org/api/1/revision/15829f851e45d1327b017be67a7b88d7725bc653/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "18e62abc98f1b22144c0eb6fd4301d1fe582a262",
+          "status": 200,
+          "git_committer_utc": "2026-07-21T13:35:45Z",
+          "directory": "86b2fa642aba593d2d1e03893387a42059690f13",
+          "note": "RMR dependency-driven parallel specification",
+          "source": "https://archive.softwareheritage.org/api/1/revision/18e62abc98f1b22144c0eb6fd4301d1fe582a262/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "809f6213674798cbcd0e76f3fbf060ebe1d68a1d",
+          "status": 200,
+          "git_committer_utc": "2026-09-23T07:03:12Z",
+          "directory": "f319e2854f4dcaedf3360c9c72ca37e3c5b27037",
+          "note": "PR589 head; gpgsig header present, not verified independently",
+          "source": "https://archive.softwareheritage.org/api/1/revision/809f6213674798cbcd0e76f3fbf060ebe1d68a1d/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "483a2203a8cc3a6f2c0da9070ca04b011f44b534",
+          "status": 200,
+          "git_committer_utc": "2026-08-20T08:43:26Z",
+          "directory": "601203001bab5fec487aa64b7b0c7200b12ddb3e",
+          "note": "upstream MAX constants correction",
+          "source": "https://archive.softwareheritage.org/api/1/revision/483a2203a8cc3a6f2c0da9070ca04b011f44b534/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "a5d22cc69ad5520df44754c528d97f2ae5651acb",
+          "status": 404,
+          "git_committer_utc": null,
+          "directory": null,
+          "note": "fork HEAD not returned",
+          "source": "https://archive.softwareheritage.org/api/1/revision/a5d22cc69ad5520df44754c528d97f2ae5651acb/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        },
+        {
+          "sha": "3d2992d47ca48a023da9f20dd458d1dadc3ab895",
+          "status": 404,
+          "git_committer_utc": null,
+          "directory": null,
+          "note": "upstream HEAD not returned",
+          "source": "https://archive.softwareheritage.org/api/1/revision/3d2992d47ca48a023da9f20dd458d1dadc3ab895/",
+          "archive_ingest_date": null,
+          "archive_origin": null
+        }
+      ],
+      "conclusion": "Five fork-associated revisions found despite origin 404; object presence does not establish first ingestion date or source origin."
+    },
+    {
+      "id": "S5-02",
+      "kind": "UPSTREAM_NEGATIVE_CONTROL",
+      "snapshot": "509925f585a93774980742b20cb5e916b67c7506",
+      "visit_ids": [
+        1007,
+        1008,
+        1009,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015,
+        1016
+      ],
+      "all_status": "full",
+      "all_type": "git-checkout",
+      "first_returned_visit_utc": "2026-11-27T10:44:40.740000Z",
+      "last_returned_visit_utc": "2026-12-01T23:56:50.150000Z",
+      "snapshot_source": "https://archive.softwareheritage.org/api/1/snapshot/509925f585a93774980742b20cb5e916b67c7506/?branches_count=10",
+      "branches": {
+        "1.8.2": {
+          "target": "9278cf5d4900d47d1942d277311656bf5b4dfa47",
+          "type": "directory"
+        },
+        "HEAD": {
+          "target": "1.8.2",
+          "type": "alias"
+        }
+      },
+      "next_branch": null,
+      "master_query_empty": true,
+      "pr533_query_empty": true,
+      "pr589_query_empty": true,
+      "interpretation": "Full checkout visit not equivalent to complete Git history or latest upstream revision; pagination limits origin history."
+    },
+    {
+      "id": "S5-03",
+      "kind": "GITHUB_METADATA_AND_ALTERNATIVE_EXPLANATIONS",
+      "repos": [
+        {
+          "name": "rafaelmeloreisnovo/BLAKE3",
+          "created": "2025-11-24T23:56:51Z",
+          "stars": 0,
+          "forks": 3,
+          "visibility": "public",
+          "parent": "BLAKE3-team/BLAKE3"
+        },
+        {
+          "name": "BLAKE3-team/BLAKE3",
+          "created": "2019-11-10T11:15:44Z",
+          "stars": 6537,
+          "forks": 503,
+          "visibility": "public"
+        }
+      ],
+      "issues": [
+        {
+          "id": 590,
+          "source": "https://github.com/BLAKE3-team/BLAKE3/issues/590",
+          "created": "2026-09-26T14:05:21Z",
+          "observed": "Reporter says discovery during testing a fork; exact fork not named in body; inspected references do not identify user's fork",
+          "causal_link": null
+        },
+        {
+          "id": 598,
+          "source": "https://github.com/BLAKE3-team/BLAKE3/issues/598",
+          "created": "2026-10-19T11:41:15Z",
+          "closed": "2026-11-30T17:02:56Z",
+          "observed": "Public discussion identifies AI-assisted correction and upstream PR610; no evidence of user's code as source"
+        }
+      ],
+      "prs": [
+        {
+          "id": 533,
+          "created": "2025-11-25T00:42:22Z",
+          "closed": "2025-11-25T03:29:05Z",
+          "merged": false
+        },
+        {
+          "id": 589,
+          "created": "2026-09-23T07:51:50Z",
+          "closed": "2026-09-23T07:59:18Z",
+          "merged": false
+        }
+      ],
+      "limits": "Fork age/popularity are possible confounders, not proven causes. No censorship, deliberate deletion, plagiarism or motive established."
+    }
+  ],
+  "next": [
+    "Locate earliest independent visit containing each exact revision via origin/snapshot reachability; distinguish object existence from ingestion date.",
+    "Compare matched fork cohorts with age/activity/visibility; query GH Archive public event records for relevant PR and push windows.",
+    "Verify archived RMR document blob and tree against GitHub; verify signature and license scope separately.",
+    "Preserve original evidence and negative findings; no new public archive deposits without authorization."
+  ],
+  "rollback": "Append-only isolated branch; no merge or external archive write."
+}
