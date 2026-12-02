@@ -1,0 +1,210 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s11",
+  "observation_date": "2026-12-02",
+  "state": "CLOSED_SCOPED_WITH_EXTERNAL_GAPS",
+  "claim_allowed": false,
+  "predecessor": {
+    "commit": "d756b7f91943cd249ed1664c81750ecc3d5a704a",
+    "blob": "e1ff1f600a623a592c07b350f7485e077d79e9a1"
+  },
+  "method": "Read-only ClickHouse public playground via Firecrawl. GH Archive derivative, not original hourly gzip. Preserve query text and selected returned rows, not entire third-party payload. UTC timestamps as returned by public event dataset.",
+  "source_description": "https://clickhouse.com/demos/explore-github-with-clickhouse-powered-real-time-analytics",
+  "queries": [
+    {
+      "sql": "SELECT event_type,created_at,action,number,head_sha,base_sha FROM github_events WHERE repo_name='BLAKE3-team/BLAKE3' AND event_type='PullRequestEvent' AND number IN (533,589) AND created_at >= '2025-11-24' AND created_at < '2026-12-03' ORDER BY created_at LIMIT 30 FORMAT JSONCompact",
+      "http": 200,
+      "rows": 2,
+      "data": [
+        [
+          "PullRequestEvent",
+          "2025-11-25 00:42:22",
+          "opened",
+          533,
+          "b45ae7e65f92356c6044b9776f27aea706eb8c19",
+          "308b95dfa15d5a0aa8cb3c5534ffd90d76122c46"
+        ],
+        [
+          "PullRequestEvent",
+          "2026-09-23 07:51:50",
+          "opened",
+          589,
+          "809f6213674798cbcd0e76f3fbf060ebe1d68a1d",
+          "6aab490a26124663329dfd3961b8469f8fdb158b"
+        ]
+      ],
+      "url": "https://play.clickhouse.com/?user=play&query=SELECT%20event_type%2Ccreated_at%2Caction%2Cnumber%2Chead_sha%2Cbase_sha%20FROM%20github_events%20WHERE%20repo_name%3D'BLAKE3-team%2FBLAKE3'%20AND%20event_type%3D'PullRequestEvent'%20AND%20number%20IN%20(533%2C589)%20AND%20created_at%20%3E%3D%20'2025-11-24'%20AND%20created_at%20%3C%20'2026-12-03'%20ORDER%20BY%20created_at%20LIMIT%2030%20FORMAT%20JSONCompact"
+    },
+    {
+      "sql": "SELECT created_at,action,number,head_sha,base_sha FROM github_events WHERE repo_name='rafaelmeloreisnovo/BLAKE3' AND event_type='PullRequestEvent' AND created_at >= '2026-01-19 08:30:00' AND created_at < '2026-01-19 10:00:00' ORDER BY created_at LIMIT 50 FORMAT JSONCompact",
+      "http": 200,
+      "rows": 6,
+      "selected_rows": [
+        [
+          "2026-01-19 08:53:40",
+          "opened",
+          23,
+          "d8d55675def2911ba308804b6b507e0707d615e0",
+          "8a262e71100145239e14cc2640caab2c3e1ebb80"
+        ],
+        [
+          "2026-01-19 08:54:04",
+          "merged",
+          23,
+          "d8d55675def2911ba308804b6b507e0707d615e0",
+          "8a262e71100145239e14cc2640caab2c3e1ebb80"
+        ]
+      ],
+      "url": "https://play.clickhouse.com/?user=play&query=SELECT%20created_at%2Caction%2Cnumber%2Chead_sha%2Cbase_sha%20FROM%20github_events%20WHERE%20repo_name%3D'rafaelmeloreisnovo%2FBLAKE3'%20AND%20event_type%3D'PullRequestEvent'%20AND%20created_at%20%3E%3D%20'2026-01-19%2008%3A30%3A00'%20AND%20created_at%20%3C%20'2026-01-19%2010%3A00%3A00'%20ORDER%20BY%20created_at%20LIMIT%2050%20FORMAT%20JSONCompact"
+    },
+    {
+      "sql": "SELECT event_type,created_at,action,number,head_sha,base_sha FROM github_events WHERE repo_name='BLAKE3-team/BLAKE3' AND event_type='PullRequestReviewCommentEvent' AND number=533 ORDER BY created_at LIMIT 30 FORMAT JSONCompact",
+      "http": 200,
+      "rows": 5,
+      "head_sha": "6ab2ba6b325bdf4beb13096f26c8d7e16ee72fbb",
+      "base_sha": "308b95dfa15d5a0aa8cb3c5534ffd90d76122c46",
+      "timestamps": [
+        "2025-11-25 00:47:16",
+        "2025-11-25 00:47:16",
+        "2025-11-25 00:47:17",
+        "2025-11-25 00:48:38",
+        "2025-11-25 01:11:07"
+      ],
+      "url": "https://play.clickhouse.com/?user=play&query=SELECT%20event_type%2Ccreated_at%2Caction%2Cnumber%2Chead_sha%2Cbase_sha%20FROM%20github_events%20WHERE%20repo_name%3D'BLAKE3-team%2FBLAKE3'%20AND%20event_type%3D'PullRequestReviewCommentEvent'%20AND%20number%3D533%20ORDER%20BY%20created_at%20LIMIT%2030%20FORMAT%20JSONCompact"
+    },
+    {
+      "sql": "SELECT event_type,action,number,count(),min(created_at),max(created_at) FROM github_events WHERE repo_name='BLAKE3-team/BLAKE3' AND event_type IN ('PullRequestEvent','IssueCommentEvent','PullRequestReviewEvent','PullRequestReviewCommentEvent') AND number IN (533,589,590,598) AND created_at >= '2025-11-24' AND created_at < '2026-12-03' GROUP BY event_type,action,number ORDER BY number,event_type,action LIMIT 100 FORMAT JSONCompact",
+      "http": 200,
+      "rows": 6,
+      "data": [
+        [
+          "IssueCommentEvent",
+          "created",
+          533,
+          3,
+          "2025-11-25 00:51:12",
+          "2025-11-25 03:29:05"
+        ],
+        [
+          "PullRequestEvent",
+          "opened",
+          533,
+          1,
+          "2025-11-25 00:42:22",
+          "2025-11-25 00:42:22"
+        ],
+        [
+          "PullRequestReviewCommentEvent",
+          "created",
+          533,
+          5,
+          "2025-11-25 00:47:16",
+          "2025-11-25 01:11:07"
+        ],
+        [
+          "PullRequestReviewEvent",
+          "created",
+          533,
+          2,
+          "2025-11-25 01:10:08",
+          "2025-11-25 01:11:09"
+        ],
+        [
+          "PullRequestReviewEvent",
+          "updated",
+          533,
+          1,
+          "2025-11-25 01:11:08",
+          "2025-11-25 01:11:08"
+        ],
+        [
+          "PullRequestEvent",
+          "opened",
+          589,
+          1,
+          "2026-09-23 07:51:50",
+          "2026-09-23 07:51:50"
+        ]
+      ],
+      "url": "https://play.clickhouse.com/?user=play&query=SELECT%20event_type%2Caction%2Cnumber%2Ccount()%2Cmin(created_at)%2Cmax(created_at)%20FROM%20github_events%20WHERE%20repo_name%3D'BLAKE3-team%2FBLAKE3'%20AND%20event_type%20IN%20('PullRequestEvent'%2C'IssueCommentEvent'%2C'PullRequestReviewEvent'%2C'PullRequestReviewCommentEvent')%20AND%20number%20IN%20(533%2C589%2C590%2C598)%20AND%20created_at%20%3E%3D%20'2025-11-24'%20AND%20created_at%20%3C%20'2026-12-03'%20GROUP%20BY%20event_type%2Caction%2Cnumber%20ORDER%20BY%20number%2Cevent_type%2Caction%20LIMIT%20100%20FORMAT%20JSONCompact"
+    },
+    {
+      "sql": "SELECT event_type,created_at,ref,action FROM github_events WHERE repo_name='rafaelmeloreisnovo/BLAKE3' AND event_type IN ('CreateEvent','ForkEvent','PublicEvent') AND created_at >= '2025-02-01' AND created_at < '2026-06-01' ORDER BY created_at LIMIT 30 FORMAT JSONCompact",
+      "http": 200,
+      "rows": 30,
+      "rows_before_limit_at_least": 35,
+      "first_row": [
+        "ForkEvent",
+        "2025-11-24 23:56:51",
+        "",
+        "forked"
+      ],
+      "url": "https://play.clickhouse.com/?user=play&query=SELECT%20event_type%2Ccreated_at%2Cref%2Caction%20FROM%20github_events%20WHERE%20repo_name%3D'rafaelmeloreisnovo%2FBLAKE3'%20AND%20event_type%20IN%20('CreateEvent'%2C'ForkEvent'%2C'PublicEvent')%20AND%20created_at%20%3E%3D%20'2025-02-01'%20AND%20created_at%20%3C%20'2026-06-01'%20ORDER%20BY%20created_at%20LIMIT%2030%20FORMAT%20JSONCompact"
+    },
+    {
+      "sql": "SELECT action,count() FROM github_events WHERE repo_name='BLAKE3-team/BLAKE3' AND event_type='PullRequestEvent' AND created_at >= '2025-11-24' AND created_at < '2025-12-01' GROUP BY action FORMAT JSONCompact",
+      "http": 200,
+      "rows": 1,
+      "data": [
+        [
+          "opened",
+          1
+        ]
+      ],
+      "url": "https://play.clickhouse.com/?user=play&query=SELECT%20action%2Ccount()%20FROM%20github_events%20WHERE%20repo_name%3D'BLAKE3-team%2FBLAKE3'%20AND%20event_type%3D'PullRequestEvent'%20AND%20created_at%20%3E%3D%20'2025-11-24'%20AND%20created_at%20%3C%20'2025-12-01'%20GROUP%20BY%20action%20FORMAT%20JSONCompact"
+    }
+  ],
+  "git_crosswalk": {
+    "pr23": {
+      "url": "https://github.com/rafaelmeloreisnovo/BLAKE3/pull/23",
+      "created_utc": "2026-01-19T08:53:40Z",
+      "merged_utc": "2026-01-19T08:54:04Z",
+      "head": "d8d55675def2911ba308804b6b507e0707d615e0",
+      "base": "8a262e71100145239e14cc2640caab2c3e1ebb80",
+      "merge": "1b7c710bd340a63886f712b789638b1c7ea00fbc"
+    },
+    "pr533_file_states": [
+      {
+        "ref": "b45ae7e65f92356c6044b9776f27aea706eb8c19",
+        "blob": "f27f903f0ea2d40cd18437c35b31d8c85ebadd80",
+        "value": "u64::max_value()",
+        "path": "src/lib.rs",
+        "source": "https://github.com/BLAKE3-team/BLAKE3/blob/b45ae7e65f92356c6044b9776f27aea706eb8c19/src/lib.rs"
+      },
+      {
+        "ref": "6ab2ba6b325bdf4beb13096f26c8d7e16ee72fbb",
+        "blob": "f27f903f0ea2d40cd18437c35b31d8c85ebadd80",
+        "value": "u64::max_value()",
+        "path": "src/lib.rs",
+        "source": "https://github.com/BLAKE3-team/BLAKE3/blob/6ab2ba6b325bdf4beb13096f26c8d7e16ee72fbb/src/lib.rs"
+      },
+      {
+        "ref": "15829f851e45d1327b017be67a7b88d7725bc653",
+        "blob": "4507824747eadcbfdc94c38559fc6ad937ab8947",
+        "value": "u64::MAX",
+        "path": "src/lib.rs",
+        "source": "https://github.com/BLAKE3-team/BLAKE3/blob/15829f851e45d1327b017be67a7b88d7725bc653/src/lib.rs"
+      }
+    ],
+    "exact_hunk": [
+      {
+        "ref": "0df9a09e6b476b6705afd08a22da7356130c5231",
+        "utc": "2025-11-25T02:23:37Z",
+        "blob": "1595f4429c049a628b93563fcf2355a12ebf94c9"
+      },
+      {
+        "ref": "483a2203a8cc3a6f2c0da9070ca04b011f44b534",
+        "utc": "2026-08-20T08:43:26Z",
+        "blob": "2e2ea2907ea89c1e69708458fe2d250cf3ee80e1"
+      }
+    ],
+    "hunk": "let max_position = u64::max_value() as i128; -> let max_position = u64::MAX as i128;",
+    "interpretation": "Identical conventional Clippy correction; earlier PR commit documented, low specificity. Opening and early review events precede that particular edit; no evidence of intentional copying."
+  },
+  "limits": [
+    "Original GH Archive gzip not recovered or hashed. ClickHouse derivative omits closing events for target PRs in queried result; no censorship inference. Dataset coverage not established.",
+    "SWH ingestion date still unknown; public PR event timestamp is a different kind of evidence.",
+    "Package archive retrieval retry static.crates.io curl exit 6 DNS; PGP not verified.",
+    "No corpus identifiers, private file locators or private source bodies published. No merge or external archive deposit."
+  ],
+  "disposition": "Public event corroboration complete for selected rows; no global proof of plagiarism; reopen only with new original artifact, independent date or code-level match."
+}
