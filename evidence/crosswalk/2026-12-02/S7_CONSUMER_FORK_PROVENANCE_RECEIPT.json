@@ -1,0 +1,333 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s7.public_consumer",
+  "observation_date": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "de8d36f88221f1ffa31813142ff1e32ccb02876e",
+  "predecessor_blob": "b33d6839947180e4bc874385e4466a87a4d02e79",
+  "steps": [
+    {
+      "id": "S7-01",
+      "kind": "PUBLISHED_CONSUMER_DEPENDENCIES",
+      "method": "Firecrawl maxAge=0 read-only; version-specific Docs.rs lockfiles, crates.io API and sparse index; connector text metadata, not original archive bytes",
+      "sources": [
+        "https://www.iroh.computer/blog/blob-store-design-challenges",
+        "https://www.iroh.computer/blog/blake3-hazmat-api",
+        "https://index.crates.io/bl/ak/blake3",
+        "https://index.crates.io/ir/oh/iroh-blake3"
+      ],
+      "locks": [
+        {
+          "name": "iroh-blobs",
+          "version": "0.33.0",
+          "dependency": "iroh-blake3@1.4.5",
+          "checksum": "efbba31f40a650f58fa28dd585a8ca76d8ae3ba63aacab4c8269004a0c803930",
+          "source": "https://docs.rs/crate/iroh-blobs/0.33.0/source/Cargo.lock",
+          "registry_checksum_match": true
+        },
+        {
+          "name": "iroh-blobs",
+          "version": "0.34.0",
+          "dependency": "iroh-blake3@1.4.5",
+          "checksum": "efbba31f40a650f58fa28dd585a8ca76d8ae3ba63aacab4c8269004a0c803930",
+          "source": "https://docs.rs/crate/iroh-blobs/0.34.0/source/Cargo.lock",
+          "registry_checksum_match": true
+        },
+        {
+          "name": "iroh-blobs",
+          "version": "0.34.1",
+          "dependency": "blake3@1.8.0",
+          "checksum": "34a796731680be7931955498a16a10b2270c7762963d5d570fdbfe02dcbf314f",
+          "source": "https://docs.rs/crate/iroh-blobs/0.34.1/source/Cargo.lock",
+          "registry_checksum_match": true
+        },
+        {
+          "name": "iroh-blobs",
+          "version": "0.35.0",
+          "dependency": "blake3@1.8.0",
+          "checksum": "34a796731680be7931955498a16a10b2270c7762963d5d570fdbfe02dcbf314f",
+          "source": "https://docs.rs/crate/iroh-blobs/0.35.0/source/Cargo.lock",
+          "registry_checksum_match": true
+        },
+        {
+          "name": "bao-tree",
+          "version": "0.15.0",
+          "dependency": "blake3@1.8.0",
+          "checksum": "34a796731680be7931955498a16a10b2270c7762963d5d570fdbfe02dcbf314f",
+          "source": "https://docs.rs/crate/bao-tree/0.15.0/source/Cargo.lock",
+          "registry_checksum_match": true
+        },
+        {
+          "name": "bao",
+          "version": "0.13.1",
+          "dependency": "blake3@1.8.1",
+          "checksum": "389a099b34312839e16420d499a9cad9650541715937ffbdd40d36f49e77eeb3",
+          "source": "https://docs.rs/crate/bao/0.13.1/source/Cargo.lock",
+          "registry_checksum_match": true
+        }
+      ],
+      "registry_checksums": {
+        "iroh-blake3@1.4.5": "efbba31f40a650f58fa28dd585a8ca76d8ae3ba63aacab4c8269004a0c803930",
+        "blake3@1.7.0": "b17679a8d69b6d7fd9cd9801a536cec9fa5e5970b69f9d4747f70b39b031f5e7",
+        "blake3@1.8.0": "34a796731680be7931955498a16a10b2270c7762963d5d570fdbfe02dcbf314f",
+        "blake3@1.8.1": "389a099b34312839e16420d499a9cad9650541715937ffbdd40d36f49e77eeb3",
+        "blake3@1.8.2": "3888aaa89e4b2a40fca9848e400f6a658a5a3978de7be858e209cafa8be9a4a0"
+      },
+      "registry_publications": [
+        {
+          "name": "blake3",
+          "version": "1.8.0",
+          "utc": "2025-03-31T05:21:41.867644Z",
+          "source": "https://crates.io/api/v1/crates/blake3/1.8.0"
+        },
+        {
+          "name": "iroh-blobs",
+          "version": "0.34.1",
+          "utc": "2025-04-07T16:25:36.082528Z",
+          "source": "https://crates.io/api/v1/crates/iroh-blobs/0.34.1"
+        },
+        {
+          "name": "bao",
+          "version": "0.13.1",
+          "utc": "2025-04-07T21:56:43.493413Z",
+          "source": "https://crates.io/api/v1/crates/bao/0.13.1"
+        },
+        {
+          "name": "iroh-blobs",
+          "version": "0.35.0",
+          "utc": "2025-05-12T18:26:27.233144Z",
+          "source": "https://crates.io/api/v1/crates/iroh-blobs/0.35.0"
+        }
+      ],
+      "package_vcs": [
+        {
+          "version": "1.7.0",
+          "sha": "a9e92981a5c15db7f6c3a040ffc764b7a49eb4d4",
+          "source": "https://docs.rs/crate/blake3/1.7.0/source/.cargo_vcs_info.json"
+        },
+        {
+          "version": "1.8.0",
+          "sha": "00c2ea974d33d19d91d8de3c12ff8c8eb1fc8dbd",
+          "source": "https://docs.rs/crate/blake3/1.8.0/source/.cargo_vcs_info.json"
+        },
+        {
+          "version": "1.8.1",
+          "sha": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+          "source": "https://docs.rs/crate/blake3/1.8.1/source/.cargo_vcs_info.json"
+        },
+        {
+          "version": "1.8.2",
+          "sha": "df610ddc3b93841ffc59a87e3da659a15910eb46",
+          "source": "https://docs.rs/crate/blake3/1.8.2/source/.cargo_vcs_info.json"
+        }
+      ],
+      "limitations": "Package bytes not downloaded or hashed independently; lockfile records resolution not runtime execution. Iroh fork history described by maintainer, not independent of BLAKE3 development."
+    },
+    {
+      "id": "S7-02",
+      "kind": "ZERO_STAR_FORK_CONTROL",
+      "sources": [
+        "https://api.github.com/repos/BLAKE3-team/BLAKE3/forks?sort=oldest&per_page=100&page=4",
+        "https://api.github.com/repos/BLAKE3-team/BLAKE3/forks?sort=oldest&per_page=100&page=5"
+      ],
+      "rows_examined": 200,
+      "cohort_count": 15,
+      "cohort_names": [
+        "piegope/BLAKE3",
+        "lizhaohai369/fork-BLAKE3-asm",
+        "ibmibmibm/BLAKE3",
+        "qdxiaoxin/BLAKE3",
+        "mimi89999/BLAKE3",
+        "mdeck/BLAKE3",
+        "zhugecaomao/BLAKE3",
+        "theapplegates/BLAKE3",
+        "shiv4289/BLAKE3",
+        "neomlet/BLAKE3",
+        "DSeeLP/BLAKE3",
+        "savs/BLAKE3",
+        "shgpavel/BLAKE3",
+        "smoonthsky/BLAKE3",
+        "drinkcat/BLAKE3"
+      ],
+      "forks": [
+        {
+          "repo": "piegope/BLAKE3",
+          "created": "2025-03-04T09:21:05Z",
+          "sha": "9edb473fa81c422acc2cb611f55c4df52d1cdbbb",
+          "git_utc": "2025-03-02T22:39:20Z",
+          "tree": "1d1f576f933f6a85271ea0fda48165279e59fca9",
+          "source": "https://api.github.com/repos/piegope/BLAKE3/commits/master",
+          "same_official_commit_and_tree": true
+        },
+        {
+          "repo": "lizhaohai369/fork-BLAKE3-asm",
+          "created": "2025-03-19T03:48:37Z",
+          "sha": "657c312945eb611ee149b9e331d8db93cad95c58",
+          "git_utc": "2025-03-18T18:39:08Z",
+          "tree": "ffadd6502771eec0a2eea2880558d404c6f71035",
+          "source": "https://api.github.com/repos/lizhaohai369/fork-BLAKE3-asm/commits/master",
+          "same_official_commit_and_tree": true
+        },
+        {
+          "repo": "zhugecaomao/BLAKE3",
+          "created": "2025-04-01T05:04:27Z",
+          "sha": "00c2ea974d33d19d91d8de3c12ff8c8eb1fc8dbd",
+          "git_utc": "2025-03-31T05:00:46Z",
+          "tree": "2635bcb6495c469a1e2a74c58a48a28b4f7e3662",
+          "source": "https://api.github.com/repos/zhugecaomao/BLAKE3/commits/master",
+          "same_official_commit_and_tree": true
+        },
+        {
+          "repo": "neomlet/BLAKE3",
+          "created": "2025-04-18T04:46:50Z",
+          "sha": "70c8fe96a9535e122f8b70777d01aab8ca18fa73",
+          "git_utc": "2025-04-17T14:53:36Z",
+          "tree": "1014057ef2869403c1294be565f628101d19bda1",
+          "source": "https://api.github.com/repos/neomlet/BLAKE3/commits/master",
+          "same_official_commit_and_tree": true
+        },
+        {
+          "repo": "smoonthsky/BLAKE3",
+          "created": "2025-05-16T02:39:12Z",
+          "sha": "33038828510d0ce83d5c1cbc1efb10e683c15aaa",
+          "git_utc": "2025-05-07T21:04:26Z",
+          "tree": "c0a58cbe74904bde2988c3482c37002b60e8fab9",
+          "source": "https://api.github.com/repos/smoonthsky/BLAKE3/commits/master",
+          "same_official_commit_and_tree": true
+        },
+        {
+          "repo": "drinkcat/BLAKE3",
+          "created": "2025-05-24T20:32:35Z",
+          "sha": "33038828510d0ce83d5c1cbc1efb10e683c15aaa",
+          "git_utc": "2025-05-07T21:04:26Z",
+          "tree": "c0a58cbe74904bde2988c3482c37002b60e8fab9",
+          "source": "https://api.github.com/repos/drinkcat/BLAKE3/commits/master",
+          "same_official_commit_and_tree": true
+        }
+      ],
+      "distinct_commits": 5,
+      "archive_controls": [
+        {
+          "repo": "piegope/BLAKE3",
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fpiegope%2FBLAKE3&from=2025&to=2025&output=json&fl=timestamp,original,statuscode,digest,length&limit=20",
+          "cdx_http": 200,
+          "cdx_rows": 0,
+          "swh_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/piegope/BLAKE3/visits/",
+          "swh_http": 404
+        },
+        {
+          "repo": "zhugecaomao/BLAKE3",
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fzhugecaomao%2FBLAKE3&from=2025&to=2025&output=json&fl=timestamp,original,statuscode,digest,length&limit=20",
+          "cdx_http": 200,
+          "cdx_rows": 0,
+          "swh_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/zhugecaomao/BLAKE3/visits/",
+          "swh_http": 404
+        },
+        {
+          "repo": "neomlet/BLAKE3",
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fneomlet%2FBLAKE3&from=2025&to=2025&output=json&fl=timestamp,original,statuscode,digest,length&limit=20",
+          "cdx_http": 200,
+          "cdx_rows": 0,
+          "swh_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/neomlet/BLAKE3/visits/",
+          "swh_http": 404
+        },
+        {
+          "repo": "smoonthsky/BLAKE3",
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=github.com%2Fsmoonthsky%2FBLAKE3&from=2025&to=2025&output=json&fl=timestamp,original,statuscode,digest,length&limit=20",
+          "cdx_http": 200,
+          "cdx_rows": 0,
+          "swh_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/smoonthsky/BLAKE3/visits/",
+          "swh_http": 404
+        }
+      ],
+      "limitations": "Current fork metadata and HEAD not independent historic capture of original fork creation. Nonrandom sample; no censorship inference."
+    },
+    {
+      "id": "S7-03",
+      "kind": "PINNED_TREE_BLOB_CROSSWALK",
+      "paths": [
+        "c/blake3_neon.c",
+        "c/blake3_tbb.cpp",
+        "src/guts.rs",
+        "src/hazmat.rs",
+        "src/join.rs",
+        "src/lib.rs"
+      ],
+      "refs": [
+        "9edb473fa81c422acc2cb611f55c4df52d1cdbbb",
+        "657c312945eb611ee149b9e331d8db93cad95c58",
+        "00c2ea974d33d19d91d8de3c12ff8c8eb1fc8dbd",
+        "70c8fe96a9535e122f8b70777d01aab8ca18fa73",
+        "33038828510d0ce83d5c1cbc1efb10e683c15aaa",
+        "a5d22cc69ad5520df44754c528d97f2ae5651acb",
+        "3d2992d47ca48a023da9f20dd458d1dadc3ab895"
+      ],
+      "matrix": [
+        [
+          "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          null,
+          "ecde3261887a5f079a44486509b9e315cf7d909b",
+          null,
+          "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "355668fbd7e80c67a17eeec4e79f3fdc5e21c90e"
+        ],
+        [
+          "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "c2bc2dbed1961b38f0518affffb42878c5d4d03d",
+          "ecde3261887a5f079a44486509b9e315cf7d909b",
+          null,
+          "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "92bdbdb96abbeb88520f8c8f784c4cbba536d93e"
+        ],
+        [
+          "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "c2bc2dbed1961b38f0518affffb42878c5d4d03d",
+          "6bbf5a5712a331e0fe0b07df2fc0584e700e29ce",
+          "2fd2449dbfede6396fc439b43d1272d8550cc3d5",
+          "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "027d4baca601be3de8b4e618a5054bd2898a94e6"
+        ],
+        [
+          "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "c2bc2dbed1961b38f0518affffb42878c5d4d03d",
+          "6bbf5a5712a331e0fe0b07df2fc0584e700e29ce",
+          "2fd2449dbfede6396fc439b43d1272d8550cc3d5",
+          "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "d777896f4a4873c9e5fe27b5e3fa45b435f14318"
+        ],
+        [
+          "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "c2bc2dbed1961b38f0518affffb42878c5d4d03d",
+          "6bbf5a5712a331e0fe0b07df2fc0584e700e29ce",
+          "c5b5d48090192c50b2851369830e8ded0cf8f186",
+          "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "280964bd3084557ea5f2bb73c3e8586833d7ef87"
+        ],
+        [
+          "53ce83c3b6f351087c26952ab1d37f633b0a7d2d",
+          "c2bc2dbed1961b38f0518affffb42878c5d4d03d",
+          "158446b268060f293e527cf767b7b856f270c68c",
+          "eb155691c9289227a0c58f9eecac7eb23a05b245",
+          "e42e830efea0261bbd90c1e2c2960fa1c25fff0c",
+          "6f652071de0ad06626c427e40354e7ee4872be76"
+        ],
+        [
+          "794ea80f4715c63aa5d8593ad2cf21fe427089a9",
+          "c2bc2dbed1961b38f0518affffb42878c5d4d03d",
+          "6bbf5a5712a331e0fe0b07df2fc0584e700e29ce",
+          "eb155691c9289227a0c58f9eecac7eb23a05b245",
+          "862ebcf9a55e095e44aa56ed284aebfb19285806",
+          "c4645b350ca431019901665785da8c653137e5dd"
+        ]
+      ],
+      "tree_truncated": false,
+      "interpretation": "Old NEON blob survives in current fork; TBB inherited; join differs; hazmat current shared. Git blob identity not SHA256 package checksum. No proof of original authorship or copying from user's work."
+    }
+  ],
+  "rollback": "Append-only receipt on existing review branch; no merge, no archive deposit, no private corpus or full third-party source bodies.",
+  "next": [
+    "Download authentic .crate and verify SHA256; compare extracted source files to exact Git blobs.",
+    "Extend to consumer packages with vendored C/ASM and independently dated distro builds.",
+    "Compare original fork-specific commits and source signatures against dated private evidence without exporting it."
+  ]
+}
