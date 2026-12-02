@@ -1,0 +1,108 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s9",
+  "observation_date": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor": {
+    "commit": "914069364e5f931b8da21c2505228fe466bee829",
+    "blob": "c9191abb0fbaad0934b25e0c4f1ac701b08fdf7f"
+  },
+  "steps": [
+    {
+      "id": "S9-01",
+      "state": "RESOLVED_SCOPED",
+      "scope": "S8 historical hazmat six-byte discrepancy",
+      "source_git": {
+        "revision": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+        "blob": "2fd2449dbfede6396fc439b43d1272d8550cc3d5",
+        "length": 28970,
+        "sha256": "904134d693096dc2f6c11e7beafc4e9f8f882976af716afee8c728e53d07c259",
+        "base64_decoded_equals_utf8": true
+      },
+      "source_debian": {
+        "url": "https://sources.debian.org/data/main/r/rust-blake3/1.8.1-1/src/hazmat.rs",
+        "length": 28976,
+        "sha256": "aec4cf942ad5cd9dc62ada79acfc6cb950c26513889758ecb6604b4485413b8f",
+        "matches_provider_checksum": true
+      },
+      "patch": {
+        "url": "https://sources.debian.org/data/main/r/rust-blake3/1.8.1-1/debian/patches/relax-deps.patch",
+        "length": 1211,
+        "sha256": "f830b02d4c3697ba344938512a22d836c89e5b7bab0a7ba36fbbb6ac18ab86ac",
+        "line": 342,
+        "removed": "/// ```",
+        "added": "/// ```ignore",
+        "delta_bytes": 6
+      },
+      "tests": {
+        "sha256_kat_passed": 2,
+        "sha256_kat_total": 2,
+        "forward_exact": true,
+        "reverse_exact": true,
+        "wrong_line_rejected": true,
+        "extra_byte_rejected": true
+      },
+      "method": "ASCII connector content; decode GitHub base64 independently and compare; Firecrawl rawHtml text representation; calculate SHA256 and compare Debian published checksum. Apply/reverse single exact line replacement, compare entire text. Four Debian patch files inspected; only relax-deps.patch contains this hazmat change.",
+      "interpretation": "Documented Rustdoc test suppression; not evidence of clandestine source alteration. No change to hashing algorithm in this hunk. No full package signature or binary verification."
+    },
+    {
+      "id": "S9-02",
+      "state": "OBSERVED_SCOPED",
+      "scope": "independent archive revision/tree/content for fork join change",
+      "revision": "d8d55675def2911ba308804b6b507e0707d615e0",
+      "parent": "8a262e71100145239e14cc2640caab2c3e1ebb80",
+      "git_committer_utc": "2026-01-19T08:53:38Z",
+      "directory": "7a290997404fa1bfabc4739c489af3266b125b52",
+      "path": "src/join.rs",
+      "blob": "e42e830efea0261bbd90c1e2c2960fa1c25fff0c",
+      "sha256": "dabf62713755ce6ecef86587b99ed251dfcafdc408934a89049590c6dfc8de66",
+      "sha1_raw": "04d77a7439bebd4f4b13fafa474e3ab672456ee1",
+      "blake2s256": "68833b306f09373a6d19fbc7512b8df7699924c1aa2e4d2d968cd813067240fc",
+      "length": 2942,
+      "raw_archive_connector_text_equals_current_fork": true,
+      "change": "two #[inline] to #[inline(always)] replacements, SerialJoin and RayonJoin",
+      "sources": [
+        "https://github.com/rafaelmeloreisnovo/BLAKE3/commit/d8d55675def2911ba308804b6b507e0707d615e0",
+        "https://archive.softwareheritage.org/api/1/revision/d8d55675def2911ba308804b6b507e0707d615e0/",
+        "https://archive.softwareheritage.org/api/1/directory/7a290997404fa1bfabc4739c489af3266b125b52/src/join.rs/",
+        "https://archive.softwareheritage.org/api/1/content/sha1_git:e42e830efea0261bbd90c1e2c2960fa1c25fff0c/",
+        "https://archive.softwareheritage.org/api/1/content/sha1_git:e42e830efea0261bbd90c1e2c2960fa1c25fff0c/raw/"
+      ],
+      "archive_ingest_utc": null,
+      "interpretation": "Specific fork delta and preservation independently corroborated; not proof of first ingestion date, performance, exclusive authorship or transfer."
+    },
+    {
+      "id": "S9-03",
+      "state": "OBSERVED_SCOPED",
+      "scope": "independent archive historical upstream hazmat",
+      "revision": "ad639b126ef9b5f3b131093363cc3bb6bba4c3bf",
+      "directory": "5f30236dfabbd0a07d67ca331ae7b58555aa5268",
+      "blob": "2fd2449dbfede6396fc439b43d1272d8550cc3d5",
+      "sha256": "904134d693096dc2f6c11e7beafc4e9f8f882976af716afee8c728e53d07c259",
+      "sha1_raw": "4b4ec98ec356a5882a7846cac8f40aef72defee1",
+      "blake2s256": "d9a497bbd86251891de69adac25e69e9a7369b435da05628dad62dc2a9c5f6c5",
+      "sources": [
+        "https://archive.softwareheritage.org/api/1/revision/ad639b126ef9b5f3b131093363cc3bb6bba4c3bf/",
+        "https://archive.softwareheritage.org/api/1/directory/5f30236dfabbd0a07d67ca331ae7b58555aa5268/src/hazmat.rs/",
+        "https://archive.softwareheritage.org/api/1/content/sha1_git:2fd2449dbfede6396fc439b43d1272d8550cc3d5/"
+      ]
+    },
+    {
+      "id": "S9-04",
+      "state": "BLOCKED_DNS",
+      "sources": [
+        "https://static.crates.io/crates/blake3/blake3-1.8.1.crate",
+        "https://deb.debian.org/debian/pool/main/r/rust-blake3/rust-blake3_1.8.1.orig.tar.gz"
+      ],
+      "curl_exit": 6,
+      "downloaded_files": 0,
+      "signature_verified": false
+    }
+  ],
+  "next": [
+    "Verify package bytes and PGP signature in network-enabled environment.",
+    "Locate independent ingestion timestamps of fork-specific revisions.",
+    "Continue private NOVOexport code crosswalk beyond the 12 previously scanned shards; distinguish source, implementation, execution and claim."
+  ],
+  "rollback": "Append-only successor; no merge or private content publication. S8 remains intact."
+}
