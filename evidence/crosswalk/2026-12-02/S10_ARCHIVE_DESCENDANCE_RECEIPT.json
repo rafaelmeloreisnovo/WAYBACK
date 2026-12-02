@@ -1,0 +1,126 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s10.public",
+  "observation_date": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor": {
+    "commit": "3dcdaea6c2bdbd2656c65fe06d1a7f8e51fc8bc8",
+    "blob": "ae36713279760b51f6ab66d38de87af69ebde7fb"
+  },
+  "steps": [
+    {
+      "id": "S10-01",
+      "scope": "public downstream genealogy of fork-specific join change",
+      "source": "https://api.github.com/repos/rafaelmeloreisnovo/BLAKE3/forks?per_page=100",
+      "revision": "d8d55675def2911ba308804b6b507e0707d615e0",
+      "method": "Firecrawl read-only GitHub REST public responses; compare exact revision against master; merge-base equals queried revision and behind_by=0",
+      "descendants": [
+        {
+          "repo": "wojcikiewicz17/BLAKE3",
+          "created_utc": "2026-05-05T13:55:25Z",
+          "ahead_by": 207,
+          "behind_by": 0,
+          "compare_status": "ahead",
+          "compare_http": 200,
+          "source": "https://api.github.com/repos/wojcikiewicz17/BLAKE3/compare/d8d55675def2911ba308804b6b507e0707d615e0...master",
+          "software_heritage_origin_http": 404,
+          "archive_source": "https://archive.softwareheritage.org/api/1/origin/https://github.com/wojcikiewicz17/BLAKE3/visits/"
+        },
+        {
+          "repo": "rafareism/RmrPai",
+          "created_utc": "2026-05-02T11:10:34Z",
+          "ahead_by": 194,
+          "behind_by": 0,
+          "compare_status": "ahead",
+          "compare_http": 200,
+          "source": "https://api.github.com/repos/rafareism/RmrPai/compare/d8d55675def2911ba308804b6b507e0707d615e0...master",
+          "software_heritage_origin_http": 404,
+          "archive_source": "https://archive.softwareheritage.org/api/1/origin/https://github.com/rafareism/RmrPai/visits/"
+        },
+        {
+          "repo": "ednadefatima1959-max/PAI",
+          "created_utc": "2026-03-30T10:03:50Z",
+          "ahead_by": 164,
+          "behind_by": 0,
+          "compare_status": "ahead",
+          "compare_http": 200,
+          "source": "https://api.github.com/repos/ednadefatima1959-max/PAI/compare/d8d55675def2911ba308804b6b507e0707d615e0...master",
+          "software_heritage_origin_http": 404,
+          "archive_source": "https://archive.softwareheritage.org/api/1/origin/https://github.com/ednadefatima1959-max/PAI/visits/"
+        }
+      ],
+      "interpretation": "Current downstream ancestry corroborates distribution of revision across the fork network. Repository creation timestamp does not establish exact historical checkout contents or independent archival ingestion. No inference about operator identity or intent."
+    },
+    {
+      "id": "S10-02",
+      "scope": "independent archive discovery time",
+      "authorities_queries": [
+        {
+          "swhid": "swh:1:rev:d8d55675def2911ba308804b6b507e0707d615e0",
+          "url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:rev:d8d55675def2911ba308804b6b507e0707d615e0/authorities/",
+          "http": 200,
+          "authority_count": 0
+        },
+        {
+          "swhid": "swh:1:rev:15829f851e45d1327b017be67a7b88d7725bc653",
+          "url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:rev:15829f851e45d1327b017be67a7b88d7725bc653/authorities/",
+          "http": 200,
+          "authority_count": 0
+        },
+        {
+          "swhid": "swh:1:rev:809f6213674798cbcd0e76f3fbf060ebe1d68a1d",
+          "url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:rev:809f6213674798cbcd0e76f3fbf060ebe1d68a1d/authorities/",
+          "http": 200,
+          "authority_count": 0
+        },
+        {
+          "swhid": "swh:1:cnt:e42e830efea0261bbd90c1e2c2960fa1c25fff0c",
+          "url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:cnt:e42e830efea0261bbd90c1e2c2960fa1c25fff0c/authorities/",
+          "http": 200,
+          "authority_count": 0
+        }
+      ],
+      "provenance_queries": [
+        {
+          "swhid": "swh:1:rev:d8d55675def2911ba308804b6b507e0707d615e0",
+          "url": "https://archive.softwareheritage.org/api/1/provenance/whereis/swh:1:rev:d8d55675def2911ba308804b6b507e0707d615e0/",
+          "http": 401
+        },
+        {
+          "swhid": "swh:1:cnt:e42e830efea0261bbd90c1e2c2960fa1c25fff0c",
+          "url": "https://archive.softwareheritage.org/api/1/provenance/whereis/swh:1:cnt:e42e830efea0261bbd90c1e2c2960fa1c25fff0c/",
+          "http": 401
+        }
+      ],
+      "first_ingestion_utc": null,
+      "state": "BLOCKED_AUTH_AND_MISSING_METADATA",
+      "interpretation": "Empty extrinsic authorities do not imply absence of archival visits; no authorization bypass attempted."
+    },
+    {
+      "id": "S10-03",
+      "scope": "original compressed package recovery",
+      "sources": [
+        {
+          "url": "https://static.crates.io/crates/blake3/blake3-1.8.1.crate",
+          "curl_exit": 6,
+          "state": "BLOCKED_DNS"
+        },
+        {
+          "url": "https://snapshot.debian.org/file/84b7480d5c025f93e9b81b7ce57fe9d41f5920ad",
+          "curl_exit": 6,
+          "state": "BLOCKED_DNS"
+        },
+        {
+          "url": "https://mirrors.lug.mtu.edu/debian/pool/main/r/rust-blake3/rust-blake3_1.8.1.orig.tar.gz",
+          "curl_exit": 6,
+          "state": "BLOCKED_DNS"
+        }
+      ],
+      "alternate_download": "URL inaccessible in web retrieval; container download rejected",
+      "downloaded_archives": 0,
+      "pgp_verified": false
+    }
+  ],
+  "limits": "Only public sources and locators. Private corpus analysis separately held in authorized private custody, not reproduced or indexed here. No allegations established. No new archive deposits, changes to upstream, or main merge.",
+  "rollback": "Append-only corrective successor, preserve prior objects."
+}
