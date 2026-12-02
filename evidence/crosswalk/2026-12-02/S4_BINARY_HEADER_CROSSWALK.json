@@ -1,0 +1,480 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s4",
+  "observation_date_utc": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "7bc803bc65332eb6f562e8b6d277804f72390e9f",
+  "predecessor_blob": "4e29a63a4313c5bbb45e52d7679349ddfd1a8a2d",
+  "source_method": "Firecrawl maxAge=0 rawHtml + markdown; exact id_ replay URLs; lexical tags and href/src/action attributes; no original response bytes",
+  "replay_template": "https://web.archive.org/web/{stamp}id_/{original}",
+  "headers": {
+    "observed_connector_status": 200,
+    "observed_connector_content_type": "text/html",
+    "declared_html_charset": "windows-1252",
+    "original_http_headers": {
+      "etag": null,
+      "last_modified": null,
+      "server": null,
+      "date": null,
+      "memento_datetime": null,
+      "content_length": null
+    },
+    "state": "TOKEN_VAZIO_ORIGINAL_HEADERS"
+  },
+  "variables": [
+    "http200",
+    "charset_windows1252",
+    "cesar_ref",
+    "reisoffice_ref",
+    "asp_ref",
+    "author_metadata_present",
+    "crypto_terms_present"
+  ],
+  "crypto_terms": [
+    "blake3",
+    "merkle",
+    "sha256",
+    "fifo",
+    "fofi"
+  ],
+  "semantics": "1 observed, 0 not found by defined query, null unavailable; not universal absence; author metadata presence does not establish authorship",
+  "rows": [
+    {
+      "id": "G05",
+      "stamp": "20050316182628",
+      "original": "http://www.geocities.com:80/MotorCity/Track/1665/",
+      "title": "Yahoo! GeoCities",
+      "chars": 4230,
+      "tags": {
+        "table": 6,
+        "tr": 12,
+        "td": 16,
+        "a": 8,
+        "img": 3,
+        "script": 4,
+        "form": 1
+      },
+      "refs": {
+        "cesar": 0,
+        "reis": 0,
+        "geo": 3
+      },
+      "v": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        null,
+        0
+      ]
+    },
+    {
+      "id": "G07",
+      "stamp": "20070401122607",
+      "original": "http://www.geocities.com:80/MotorCity/Track/1665/",
+      "title": "Copiadoras Impressoras fax",
+      "chars": 14910,
+      "tags": {
+        "table": 6,
+        "tr": 8,
+        "td": 9,
+        "a": 36,
+        "img": 2,
+        "script": 3,
+        "form": 0
+      },
+      "refs": {
+        "cesar": 27,
+        "reis": 0,
+        "geo": 10
+      },
+      "v": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        null,
+        0
+      ]
+    },
+    {
+      "id": "G09",
+      "stamp": "20090724130216",
+      "original": "http://geocities.com/MotorCity/Track/1665/",
+      "title": "Copiadoras Impressoras fax",
+      "chars": 14889,
+      "tags": {
+        "table": 6,
+        "tr": 8,
+        "td": 9,
+        "a": 36,
+        "img": 2,
+        "script": 3,
+        "form": 0
+      },
+      "refs": {
+        "cesar": 27,
+        "reis": 0,
+        "geo": 9
+      },
+      "v": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        null,
+        0
+      ]
+    },
+    {
+      "id": "C06",
+      "stamp": "20060919065932",
+      "original": "http://www.cesarreis.com.br:80/telas/ProdFTO.asp?",
+      "title": "Reis Office",
+      "chars": 37967,
+      "tags": {
+        "table": 45,
+        "tr": 129,
+        "td": 176,
+        "a": 78,
+        "img": 15,
+        "script": 5,
+        "form": 1
+      },
+      "refs": {
+        "cesar": 7,
+        "reis": 0,
+        "geo": 0
+      },
+      "v": [
+        1,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "id": "R08",
+      "stamp": "20080501153240",
+      "original": "http://www.reisoffice.com.br:80/",
+      "title": "Reis Office",
+      "chars": 186144,
+      "tags": {
+        "table": 136,
+        "tr": 743,
+        "td": 868,
+        "a": 690,
+        "img": 28,
+        "script": 6,
+        "form": 0
+      },
+      "refs": {
+        "cesar": 1,
+        "reis": 663,
+        "geo": 0
+      },
+      "v": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  ],
+  "enumeration": {
+    "state_count": 128,
+    "states": [
+      "0000000",
+      "0000001",
+      "0000010",
+      "0000011",
+      "0000100",
+      "0000101",
+      "0000110",
+      "0000111",
+      "0001000",
+      "0001001",
+      "0001010",
+      "0001011",
+      "0001100",
+      "0001101",
+      "0001110",
+      "0001111",
+      "0010000",
+      "0010001",
+      "0010010",
+      "0010011",
+      "0010100",
+      "0010101",
+      "0010110",
+      "0010111",
+      "0011000",
+      "0011001",
+      "0011010",
+      "0011011",
+      "0011100",
+      "0011101",
+      "0011110",
+      "0011111",
+      "0100000",
+      "0100001",
+      "0100010",
+      "0100011",
+      "0100100",
+      "0100101",
+      "0100110",
+      "0100111",
+      "0101000",
+      "0101001",
+      "0101010",
+      "0101011",
+      "0101100",
+      "0101101",
+      "0101110",
+      "0101111",
+      "0110000",
+      "0110001",
+      "0110010",
+      "0110011",
+      "0110100",
+      "0110101",
+      "0110110",
+      "0110111",
+      "0111000",
+      "0111001",
+      "0111010",
+      "0111011",
+      "0111100",
+      "0111101",
+      "0111110",
+      "0111111",
+      "1000000",
+      "1000001",
+      "1000010",
+      "1000011",
+      "1000100",
+      "1000101",
+      "1000110",
+      "1000111",
+      "1001000",
+      "1001001",
+      "1001010",
+      "1001011",
+      "1001100",
+      "1001101",
+      "1001110",
+      "1001111",
+      "1010000",
+      "1010001",
+      "1010010",
+      "1010011",
+      "1010100",
+      "1010101",
+      "1010110",
+      "1010111",
+      "1011000",
+      "1011001",
+      "1011010",
+      "1011011",
+      "1011100",
+      "1011101",
+      "1011110",
+      "1011111",
+      "1100000",
+      "1100001",
+      "1100010",
+      "1100011",
+      "1100100",
+      "1100101",
+      "1100110",
+      "1100111",
+      "1101000",
+      "1101001",
+      "1101010",
+      "1101011",
+      "1101100",
+      "1101101",
+      "1101110",
+      "1101111",
+      "1110000",
+      "1110001",
+      "1110010",
+      "1110011",
+      "1110100",
+      "1110101",
+      "1110110",
+      "1110111",
+      "1111000",
+      "1111001",
+      "1111010",
+      "1111011",
+      "1111100",
+      "1111101",
+      "1111110",
+      "1111111"
+    ],
+    "compatible": {
+      "G05": [
+        "1100000",
+        "1100010"
+      ],
+      "G07": [
+        "1110100",
+        "1110110"
+      ],
+      "G09": [
+        "1110100",
+        "1110110"
+      ],
+      "C06": [
+        "1110110"
+      ],
+      "R08": [
+        "1111110"
+      ]
+    },
+    "pair_count": 10,
+    "pairs": [
+      {
+        "a": "G05",
+        "b": "G07",
+        "known": 6,
+        "different": 2,
+        "unknown": 1,
+        "hamming_min": 2,
+        "hamming_max": 3
+      },
+      {
+        "a": "G05",
+        "b": "G09",
+        "known": 6,
+        "different": 2,
+        "unknown": 1,
+        "hamming_min": 2,
+        "hamming_max": 3
+      },
+      {
+        "a": "G05",
+        "b": "C06",
+        "known": 6,
+        "different": 2,
+        "unknown": 1,
+        "hamming_min": 2,
+        "hamming_max": 3
+      },
+      {
+        "a": "G05",
+        "b": "R08",
+        "known": 6,
+        "different": 3,
+        "unknown": 1,
+        "hamming_min": 3,
+        "hamming_max": 4
+      },
+      {
+        "a": "G07",
+        "b": "G09",
+        "known": 6,
+        "different": 0,
+        "unknown": 1,
+        "hamming_min": 0,
+        "hamming_max": 1
+      },
+      {
+        "a": "G07",
+        "b": "C06",
+        "known": 6,
+        "different": 0,
+        "unknown": 1,
+        "hamming_min": 0,
+        "hamming_max": 1
+      },
+      {
+        "a": "G07",
+        "b": "R08",
+        "known": 6,
+        "different": 1,
+        "unknown": 1,
+        "hamming_min": 1,
+        "hamming_max": 2
+      },
+      {
+        "a": "G09",
+        "b": "C06",
+        "known": 6,
+        "different": 0,
+        "unknown": 1,
+        "hamming_min": 0,
+        "hamming_max": 1
+      },
+      {
+        "a": "G09",
+        "b": "R08",
+        "known": 6,
+        "different": 1,
+        "unknown": 1,
+        "hamming_min": 1,
+        "hamming_max": 2
+      },
+      {
+        "a": "C06",
+        "b": "R08",
+        "known": 7,
+        "different": 1,
+        "unknown": 0,
+        "hamming_min": 1,
+        "hamming_max": 1
+      }
+    ]
+  },
+  "git": [
+    {
+      "repo": "BLAKE3-team/BLAKE3",
+      "head": "3d2992d47ca48a023da9f20dd458d1dadc3ab895",
+      "tree": "d99ab86045c800358b0ca7a7b5dab3402d07a3c1",
+      "committer_utc": "2026-12-01T00:14:56Z",
+      "author_utc": "2026-12-01T00:06:26Z",
+      "parents": [
+        "cea883f23c60ef307c07882e8574eb4315fde30a"
+      ]
+    },
+    {
+      "repo": "rafaelmeloreisnovo/BLAKE3",
+      "head": "a5d22cc69ad5520df44754c528d97f2ae5651acb",
+      "tree": "0658dbaa5bbd5ed3431bb90732f7d1f76acd5052",
+      "committer_utc": "2026-11-06T06:38:31Z",
+      "parents": [
+        "26daf57b951ce5003177eadf3e15f638930176ba",
+        "d646239007ff92f793d196b1d761adb526165b0f"
+      ]
+    }
+  ],
+  "historical_bridge": {
+    "source": "https://intranet.reisoffice.com.br/informacoes",
+    "company_declared_reorganization": "2006-08-25",
+    "classification": "DOCUMENTED_CORPORATE_HISTORY_AND_PUBLIC_LINKS_NOT_CRYPTOGRAPHIC_CAUSALITY"
+  },
+  "gaps": {
+    "blog_exact_locator": "TOKEN_VAZIO_NOT_IDENTIFIED",
+    "reisoffice_com_distinct_origin": "NOT_RECHECKED",
+    "original_warc": "TOKEN_VAZIO",
+    "visual_layout": "NOT_EXECUTED",
+    "causal_link": "NOT_ESTABLISHED"
+  },
+  "notes": [
+    "G05 to G07 brackets transition; not first publication date.",
+    "R08 connector length 186144 differs by one UTF16 code unit from prior observation 186143; retain both, do not overwrite.",
+    "The seven-bit representation is a lossy feature projection, not hash or proof of identity.",
+    "No raw HTML, names of private persons, or private corpus persisted."
+  ],
+  "rollback": "Additive receipt only; retain predecessor, no merge, no original site writes."
+}
