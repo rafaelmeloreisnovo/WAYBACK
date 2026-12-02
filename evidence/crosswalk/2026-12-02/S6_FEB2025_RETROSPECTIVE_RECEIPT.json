@@ -1,0 +1,90 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s6",
+  "observation_date_utc": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "136d55b58411f6856ce61e28921aea693c077eaf",
+  "predecessor_blob": "8e8252c2e6337dca1e6b9cd85256d9cacea7c023",
+  "steps": [
+    {
+      "id": "S6-01",
+      "kind": "GIT_ANCESTRY_SET_COMPARISON",
+      "sources": [
+        "https://api.github.com/repos/rafaelmeloreisnovo/BLAKE3/commits?sha=master&since=2025-02-01T00:00:00Z&until=2025-11-24T23:56:50Z&per_page=100",
+        "https://api.github.com/repos/BLAKE3-team/BLAKE3/commits?sha=master&since=2025-02-01T00:00:00Z&until=2025-11-24T23:56:50Z&per_page=100"
+      ],
+      "fork_count": 96,
+      "official_count": 96,
+      "shared_sha_count": 96,
+      "fork_only": 0,
+      "official_only": 0,
+      "month_counts": {
+        "2025-02": 18,
+        "2025-03": 34,
+        "2025-04": 23,
+        "2025-05": 2,
+        "2025-06": 5,
+        "2025-07": 1,
+        "2025-08": 2,
+        "2025-09": 3,
+        "2025-10": 5,
+        "2025-11": 3
+      },
+      "fork_created_utc": "2025-11-24T23:56:51Z",
+      "limitations": "Current master ancestry only, not deleted/other branches, reflogs, earlier renamed repositories or historical public availability. Counts below page limit. No proof of nonexistence of earlier work."
+    },
+    {
+      "id": "S6-02",
+      "kind": "ALTERNATE_PUBLIC_REPOSITORY",
+      "repository": "rafaelmeloreisnovo/IaFcea",
+      "created_utc": "2025-03-25T15:30:15Z",
+      "commit": "60595a58576bf2d3279191b785f4da6d6296f580",
+      "committer_utc": "2025-03-29T01:05:35Z",
+      "changed_path": "frase.md",
+      "source": "https://github.com/rafaelmeloreisnovo/IaFcea/commit/60595a58576bf2d3279191b785f4da6d6296f580",
+      "classification": "EARLIER_GITHUB_ACTIVITY_NOT_BLAKE3_PROOF",
+      "external_queries": [
+        {
+          "url": "https://archive.softwareheritage.org/api/1/revision/60595a58576bf2d3279191b785f4da6d6296f580/",
+          "status": 404
+        },
+        {
+          "url": "https://web.archive.org/cdx/search/cdx?url=rafaelmeloreisnovo.github.io%2FIaFcea%2F&from=2025&output=json&fl=timestamp,original,statuscode,digest,length",
+          "status": 200,
+          "rows": 0
+        },
+        {
+          "url": "https://web.archive.org/cdx/search/cdx?url=github.com%2Frafaelmeloreisnovo%2FIaFcea&from=2025&output=json&fl=timestamp,original,statuscode,digest,length",
+          "status": 200,
+          "rows": 0
+        }
+      ]
+    },
+    {
+      "id": "S6-03",
+      "kind": "ORIGIN_AND_OTHER_REPO_CONTROL",
+      "sources": [
+        {
+          "url": "https://archive.softwareheritage.org/api/1/origin/search/rafaelmeloreisnovo%2Fblake3/?limit=20",
+          "status": 200,
+          "rows": 0
+        },
+        {
+          "url": "https://github.com/rafaelmeloreisnovo/X0/commit/089d7140de083201cda21f8828ccd9ae93b391a2",
+          "committer_utc": "2026-07-26T04:49:57Z",
+          "repo_created_utc": "2025-12-03T04:20:31Z",
+          "classification": "LATER_RECORD_NOT_EARLY_PROOF"
+        }
+      ],
+      "fork_listing": "BLOCKED_CONNECTOR_ENDPOINT",
+      "installed_repository_search": "One BLAKE3 match; not exhaustive historical aliases."
+    }
+  ],
+  "gaps": [
+    "Earliest original code before November 2025 not identified.",
+    "External GH Archive events not fetched.",
+    "Private export byte-backed chronological reconstruction pending; no private conversation data in public receipt.",
+    "No independent ingestion date for PR533 revisions."
+  ],
+  "rollback": "Append-only isolated branch; no merge, no archive deposit."
+}
