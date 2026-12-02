@@ -1,0 +1,197 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s2",
+  "observation_date_utc": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "4dd3a6670edc5554dc35e0c7d069e70abcb0cf16",
+  "predecessor_blob": "66496abeb0c90cfa2f5ee5e5531aec3daac137e9",
+  "steps": [
+    {
+      "id": "S2-01",
+      "kind": "CDX_REQUERY",
+      "source": "https://web.archive.org/cdx/search/cdx?url=reisoffice.com.br%2F&from=20260819&to=20260901&output=json&fl=timestamp,original,statuscode,digest,length",
+      "method": "Firecrawl maxAge=0; connector representation of CDX JSON; status 200",
+      "fields": [
+        "timestamp",
+        "original",
+        "statuscode",
+        "digest",
+        "length"
+      ],
+      "rows": [
+        [
+          "20260819114652",
+          "https://reisoffice.com.br/",
+          "200",
+          "U7LBQNOVUIXPPCWKWIXTR566RLC23ECO",
+          14883
+        ],
+        [
+          "20260819114913",
+          "https://reisoffice.com.br/",
+          "200",
+          "YJGKJQAV2XXYGUWBDBPAYXTZ4OCWNYLX",
+          14881
+        ],
+        [
+          "20260819114914",
+          "https://reisoffice.com.br/",
+          "200",
+          "JSU2FSUWGGFE6G5GBGVEYLM5YTKQ6OPO",
+          14884
+        ],
+        [
+          "20260901130630",
+          "https://reisoffice.com.br/",
+          "200",
+          "6DQCX75GQHKNTQEBG723VFTEECRFDMCO",
+          14878
+        ],
+        [
+          "20260901130719",
+          "https://reisoffice.com.br/",
+          "200",
+          "TJWJ5YZGHX7CRMMRHTJSYR7IBWL5UCSQ",
+          14884
+        ],
+        [
+          "20260901130804",
+          "https://reisoffice.com.br/",
+          "200",
+          "5EWLP27IIZCEWMR3IX6PFK4CZKDP6YWJ",
+          14885
+        ],
+        [
+          "20260901141203",
+          "https://reisoffice.com.br/",
+          "200",
+          "2J55GFW2XDTVZBEXGLPUYB45PA64FZRA",
+          14884
+        ],
+        [
+          "20260901180359",
+          "https://www.reisoffice.com.br/",
+          "200",
+          "H5RU2SECKCWOKV3DTVYA3G3KUDHBSKAQ",
+          14924
+        ],
+        [
+          "20260901180452",
+          "https://www.reisoffice.com.br/",
+          "200",
+          "RBIWNJ4PKUIM5PRO77HX6MMDZC67BYE6",
+          14924
+        ]
+      ],
+      "matches_S1_rows": 4,
+      "provider_digest_verified_from_original_bytes": false
+    },
+    {
+      "id": "S2-02",
+      "kind": "CONTENT_RESOURCE_DIFFERENTIAL",
+      "captures": [
+        "20260819114652",
+        "20260819114913",
+        "20260819114914",
+        "20260901130630"
+      ],
+      "source_template": "https://web.archive.org/web/{timestamp}id_/https://reisoffice.com.br/",
+      "each": {
+        "http_status": 200,
+        "connector_html_utf16_units": 62066,
+        "approx_visible_text_utf16_units": 1660,
+        "connector_markdown_utf16_units": 8342,
+        "resource_attribute_occurrences": 158,
+        "unique_resource_attribute_values": 128
+      },
+      "adjacent_pairs": 3,
+      "each_pair": {
+        "connector_html_text_equal": false,
+        "approx_visible_text_equal": true,
+        "connector_markdown_equal": true,
+        "resource_attribute_sequence_equal": true,
+        "resource_attribute_set_jaccard": 1
+      },
+      "method": {
+        "text": "Remove comments and script/style blocks using regex; strip tags; collapse whitespace. No entity decoding or CSS visibility analysis.",
+        "resources": "Match first src/href/action attribute within script,img,link,iframe,a,form tags using regex; preserve sequence and set. No network asset bytes fetched."
+      },
+      "classification": "DIFFERENT_CONNECTOR_HTML_SAME_OBSERVED_TEXT_AND_RESOURCE_INDICATORS",
+      "limits": [
+        "No original WARC or independent HTTP bytes",
+        "No visual screenshot/pixel comparison",
+        "No full DOM/CSS/JS or dependency equivalence",
+        "No exact changed character locus determined",
+        "No causal link established to Git changes"
+      ]
+    },
+    {
+      "id": "S2-03",
+      "kind": "ADVERSARIAL_BACKLOG",
+      "controls": [
+        {
+          "id": "C01",
+          "test": "same original exact URL rather than mixing www/apex",
+          "state": "EXECUTED_SCOPED"
+        },
+        {
+          "id": "C02",
+          "test": "same tag sequence vs different CDX digest",
+          "state": "EXECUTED_SCOPED"
+        },
+        {
+          "id": "C03",
+          "test": "same visible-text proxy vs different HTML",
+          "state": "EXECUTED_SCOPED"
+        },
+        {
+          "id": "C04",
+          "test": "same resource-reference sequence vs changed asset bytes",
+          "state": "PARTIAL_REFERENCES_ONLY"
+        },
+        {
+          "id": "C05",
+          "test": "capture vs commit temporal proximity with negative windows",
+          "state": "EXECUTED_PREDECESSOR_SCOPED"
+        },
+        {
+          "id": "C06",
+          "test": "exact raw WARC digest and archive-side normalization",
+          "state": "NOT_EXECUTED"
+        },
+        {
+          "id": "C07",
+          "test": "HTML attribute, inline script and style change localization",
+          "state": "NOT_EXECUTED"
+        },
+        {
+          "id": "C08",
+          "test": "offline visual comparison with assets from same capture",
+          "state": "NOT_EXECUTED"
+        },
+        {
+          "id": "C09",
+          "test": "historical Cesar Reis path case/port/query preservation and same-origin pair",
+          "state": "PREDECESSOR_OBSERVED_NOT_RECHECKED"
+        },
+        {
+          "id": "C10",
+          "test": "full event population with cluster/density adjusted null model",
+          "state": "NOT_EXECUTED"
+        },
+        {
+          "id": "C11",
+          "test": "server-side ASP or database provenance",
+          "state": "TOKEN_VAZIO_NO_SOURCE"
+        },
+        {
+          "id": "C12",
+          "test": "BLAKE3/Merkle algorithm or code transfer",
+          "state": "TOKEN_VAZIO_NO_CAUSAL_EVIDENCE"
+        }
+      ]
+    }
+  ],
+  "raw_private_or_third_party_body_persisted": false,
+  "rollback": "Append-only branch, no merge, no archive write, no change to historical source."
+}
