@@ -1,0 +1,234 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s3",
+  "observation_date_utc": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor_commit": "f5152da5075d9cbf8c9a1341bd65f3cba00ecd39",
+  "predecessor_blob": "bd5b60872ccb5139e9ed18f30ceaf81ee3215983",
+  "steps": [
+    {
+      "id": "S3-01",
+      "kind": "MIRROR_ROUTE_PROBE",
+      "source": "https://www.geocities.ws/MotorCity/Track/1665/",
+      "method": "Firecrawl connector maxAge=0; HTTP status and rawHtml lexical indicators",
+      "routes": [
+        {
+          "path": "/MotorCity/Track/1665/",
+          "status": 200,
+          "title": "Copiadoras Impressoras fax",
+          "html_utf16_units": 16391,
+          "tags": {
+            "table": 6,
+            "tr": 8,
+            "td": 9,
+            "a": 36,
+            "img": 2,
+            "script": 9,
+            "form": 0
+          }
+        },
+        {
+          "path": "/MotorCity/Track/1665/index.html",
+          "status": 200,
+          "title": "Copiadoras Impressoras fax",
+          "html_utf16_units": 16391
+        },
+        {
+          "path": "/MotorCity/Track/1665/index.htm",
+          "status": 404
+        },
+        {
+          "path": "/MotorCity/Track/1665/default.htm",
+          "status": 404
+        },
+        {
+          "path": "/MotorCity/track/1665/",
+          "status": 404
+        }
+      ],
+      "limitations": "Matching length/title is not byte equality. Mirror not original GeoCities server."
+    },
+    {
+      "id": "S3-02",
+      "kind": "CDX_OBSERVATION",
+      "sources": [
+        "https://web.archive.org/cdx/search/cdx?url=www.geocities.com%2FMotorCity%2FTrack%2F1665%2F&output=json&fl=timestamp,original,statuscode,digest,length",
+        "https://web.archive.org/cdx/search/cdx?url=www.geocities.com%2FMotorCity%2FTrack%2F1665%2Findex.html&output=json&fl=timestamp,original,statuscode,digest,length",
+        "https://web.archive.org/cdx/search/cdx?url=www.geocities.com%2FMotorCity%2FTrack%2F1665%2Fdefault.htm&output=json&fl=timestamp,original,statuscode,digest,length"
+      ],
+      "fields": [
+        "timestamp",
+        "original",
+        "status",
+        "provider_digest",
+        "cdx_length"
+      ],
+      "selected_root_rows": [
+        [
+          "19991128071734",
+          "http://geocities.com:80/MotorCity/Track/1665",
+          301,
+          "XEQHQMNZTXPF4LNNJEZRKQNIULHZ5ZKK",
+          323
+        ],
+        [
+          "20000920075038",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "6NIAOZXXF7UZK74T5IC6XVUUUOIBVHSY",
+          855
+        ],
+        [
+          "20010404041845",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "UV3MPFJ5T6K27RXUJCNAGZHUYE4J64OG",
+          900
+        ],
+        [
+          "20021017150436",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "O22MW4VO4WE2HY3GGMAXRCHJT67BHKFW",
+          990
+        ],
+        [
+          "20030416160823",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "JUOUPVM6TLD37XQRMUI64FNARNLCOTKU",
+          988
+        ],
+        [
+          "20040710025820",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "O57IBB52DCXXILHK3YOLXR5RKF75SVL4",
+          1900
+        ],
+        [
+          "20050316182628",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "MRC75ER3VITNQMS34V4HXZSLDGFZRQZP",
+          1938
+        ],
+        [
+          "20070401122607",
+          "http://www.geocities.com:80/MotorCity/Track/1665/",
+          200,
+          "QZWKIPVYS2C6XCFKRMM54VT5AMV64GRH",
+          2993
+        ],
+        [
+          "20090724130216",
+          "http://geocities.com/MotorCity/Track/1665/",
+          200,
+          "TCJVZUROQPURVRMNV34HWGMUU7TXMTPX",
+          3157
+        ],
+        [
+          "20091027092911",
+          "http://geocities.com/MotorCity/Track/1665/",
+          200,
+          "KAQPLO5XWDDSWP3PDUXIVGU2N34OCQNQ",
+          3154
+        ]
+      ],
+      "index_html_first_observed_status_200": [
+        "20000929104405",
+        "http://www.geocities.com:80/MotorCity/Track/1665/index.html",
+        200,
+        "SQDZROGOQQC2FCPISAN3WK57KKN6ZCCC",
+        859
+      ],
+      "default_htm_query_rows": 0,
+      "default_htm_empty_is_not_nonexistence": true,
+      "wildcard_query": "BLOCKED_FETCH",
+      "provider_digests_recomputed": false
+    },
+    {
+      "id": "S3-03",
+      "kind": "HISTORICAL_REPLAY",
+      "captures": [
+        {
+          "url": "https://web.archive.org/web/20000920075038id_/http://www.geocities.com:80/MotorCity/Track/1665/",
+          "http": 200,
+          "title": "Carros Importados 2000",
+          "html_utf16_units": 1817,
+          "tags": {
+            "table": 0,
+            "tr": 0,
+            "td": 0,
+            "a": 0,
+            "img": 0,
+            "script": 0,
+            "form": 0
+          },
+          "cesar_attribute_refs": 0
+        },
+        {
+          "url": "https://web.archive.org/web/20040710025820id_/http://www.geocities.com:80/MotorCity/Track/1665/",
+          "http": 200,
+          "title": "Yahoo! GeoCities",
+          "html_utf16_units": 4120,
+          "placeholder_account_label_observed": true,
+          "tags": {
+            "table": 6,
+            "tr": 12,
+            "td": 16,
+            "a": 8,
+            "img": 3,
+            "script": 4,
+            "form": 1
+          },
+          "cesar_attribute_refs": 0
+        },
+        {
+          "url": "https://web.archive.org/web/20091027092911id_/http://geocities.com/MotorCity/Track/1665/",
+          "http": 200,
+          "title": "Copiadoras Impressoras fax",
+          "html_utf16_units": 14889,
+          "tags": {
+            "table": 6,
+            "tr": 8,
+            "td": 9,
+            "a": 36,
+            "img": 2,
+            "script": 3,
+            "form": 0
+          },
+          "cesar_attribute_refs": 27,
+          "geo_attribute_refs": 9,
+          "reisoffice_attribute_refs": 0,
+          "paths": [
+            "/menus.asp",
+            "/telas/Produtos.asp",
+            "/telas/busca/busca.asp"
+          ]
+        }
+      ],
+      "classification": "DOCUMENTED_TRANSITION_OF_OBSERVED_PAGE_CONTENT_AND_PUBLIC_LINKS",
+      "mirror_vs_2009": {
+        "html_utf16_delta": 1502,
+        "script_opening_tag_delta": 6,
+        "table_tr_td_a_img_form_counts_equal": true
+      },
+      "limitations": [
+        "Provider replay text not original WARC",
+        "Lexical tags not validated DOM",
+        "No exact asset byte equality or visual screenshot",
+        "No identity, ownership, code authorship or causal BLAKE3 claim"
+      ]
+    }
+  ],
+  "next": [
+    "Inspect 2005 and 2007 captures for first observed catalog and links",
+    "Retrieve original index.htm and index.html CDX variants independently",
+    "Compare historical exact links and parameters with Cesar Reis 2006/2008 and Reis Office 2008",
+    "Locate mirror-added scripts without attributing changes to original author",
+    "Independent WARC byte verification"
+  ],
+  "rollback": "Additive file on existing isolated branch; no merge, no original-site modifications.",
+  "raw_page_bodies_persisted": false
+}
