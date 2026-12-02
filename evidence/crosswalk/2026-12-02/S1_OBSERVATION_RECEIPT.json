@@ -1,0 +1,185 @@
+{
+  "schema": "rafaelia.wayback.crosswalk.s1",
+  "observation_date_utc": "2026-12-02",
+  "state": "OBSERVED_SCOPED_HOLD",
+  "claim_allowed": false,
+  "predecessor": "4c57d61b8d883710e3b027135a12d9323a2edfc9",
+  "source_contract": "001_PONTEIRO/START_HERE.md; governance/GATES.md; evidence/README.md",
+  "steps": [
+    {
+      "id": "S1-01",
+      "kind": "CDX_METADATA_PREDECESSOR_OBSERVATION",
+      "source": "https://web.archive.org/cdx/search/cdx?url=www.reisoffice.com.br%2F&output=json&fl=timestamp,original,statuscode,digest,length&from=2025&to=2026",
+      "rows": [
+        [
+          "20260819114652",
+          "https://reisoffice.com.br/",
+          "200",
+          "U7LBQNOVUIXPPCWKWIXTR566RLC23ECO",
+          14883
+        ],
+        [
+          "20260819114913",
+          "https://reisoffice.com.br/",
+          "200",
+          "YJGKJQAV2XXYGUWBDBPAYXTZ4OCWNYLX",
+          14881
+        ],
+        [
+          "20260819114914",
+          "https://reisoffice.com.br/",
+          "200",
+          "JSU2FSUWGGFE6G5GBGVEYLM5YTKQ6OPO",
+          14884
+        ],
+        [
+          "20260901130630",
+          "https://reisoffice.com.br/",
+          "200",
+          "6DQCX75GQHKNTQEBG723VFTEECRFDMCO",
+          14878
+        ]
+      ],
+      "fields": [
+        "timestamp",
+        "original",
+        "statuscode",
+        "provider_digest",
+        "cdx_length"
+      ],
+      "limitation": "CDX rows observed in preceding conversation pass; direct web requery in this pass inaccessible; provider digest not independently recomputed."
+    },
+    {
+      "id": "S1-02",
+      "kind": "REPLAY_CONNECTOR_TEXT",
+      "source_method": "Firecrawl rawHtml, maxAge=0, onlyMainContent=false, exact HTTPS apex source",
+      "capture_stamps": [
+        "20260819114652",
+        "20260819114913",
+        "20260819114914",
+        "20260901130630"
+      ],
+      "replay_template": "https://web.archive.org/web/{timestamp}id_/https://reisoffice.com.br/",
+      "http_status_all": 200,
+      "each": {
+        "utf16_code_units": 62066,
+        "opening_tags": {
+          "html": 1,
+          "head": 1,
+          "meta": 26,
+          "style": 2,
+          "title": 1,
+          "base": 1,
+          "link": 16,
+          "script": 32,
+          "noscript": 2,
+          "div": 119,
+          "img": 46,
+          "body": 1,
+          "iframe": 1,
+          "header": 1,
+          "a": 72,
+          "nav": 1,
+          "ul": 3,
+          "li": 12,
+          "form": 2,
+          "select": 2,
+          "option": 10,
+          "input": 7,
+          "span": 10,
+          "button": 6,
+          "i": 18,
+          "b": 3,
+          "p": 22,
+          "h2": 1,
+          "h1": 1,
+          "br": 33,
+          "hr": 2,
+          "h3": 1,
+          "table": 1,
+          "tbody": 1,
+          "tr": 1,
+          "td": 2,
+          "footer": 1
+        },
+        "script_async_lexical_pattern": 4,
+        "terms": {
+          "blake3": 0,
+          "merkle": 0,
+          "sha256": 0,
+          "sha-256": 0,
+          "fifo": 0,
+          "fofi": 0
+        }
+      },
+      "method": "Lexical regex /<\\/?([a-z][a-z0-9:-]*)\\b[^>]*>/gi; opening and closing tag sequence; trigrams as sets; compare adjacent captures.",
+      "adjacent_pairs": 3,
+      "each_pair": {
+        "tag_sequence_equal": true,
+        "trigram_set_jaccard": 1,
+        "delta_utf16_code_units": 0
+      },
+      "raw_byte_sha256": null,
+      "original_warc": null,
+      "visual_render": null,
+      "limitations": [
+        "Connector text not original HTTP payload or WARC",
+        "No byte identity claim",
+        "Regex can match comments or script text; not a validated DOM",
+        "Identical returned structures could result from replay or connector normalization"
+      ]
+    },
+    {
+      "id": "S1-03",
+      "kind": "GIT_CROSSWALK_PREDECESSOR_OBSERVATION",
+      "sources": [
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "sha": "ba02549ebc81a9cce8eb1832b128c9b4cc8aa9c9",
+          "committer_utc": "2026-08-20T08:19:39Z",
+          "delta_seconds_from_last_august_capture": 73825
+        },
+        {
+          "repo": "BLAKE3-team/BLAKE3",
+          "sha": "483a2203a8cc3a6f2c0da9070ca04b011f44b534",
+          "committer_utc": "2026-08-20T08:43:26Z",
+          "delta_seconds_from_last_august_capture": 75252
+        }
+      ],
+      "classification": "TEMPORAL_PROXIMITY_ONLY",
+      "controls": [
+        {
+          "capture": "2025-07-13T10:58:51Z",
+          "upstream": 0,
+          "fork": 0
+        },
+        {
+          "capture": "2025-11-24T17:03:26Z",
+          "upstream": 1,
+          "fork": 1,
+          "shared_git_object": "308b95dfa15d5a0aa8cb3c5534ffd90d76122c46"
+        },
+        {
+          "capture": "2026-08-19T11:49:14Z",
+          "upstream": 4,
+          "fork": 0
+        },
+        {
+          "capture": "2026-09-01T18:04:52Z",
+          "upstream": 0,
+          "fork": 0
+        }
+      ],
+      "control_window_hours": 24,
+      "limitations": "Selected windows; no statistical enrichment claim. Git committer timestamp not first public publication."
+    }
+  ],
+  "next": [
+    "Requery CDX and record exact original URL, case, port, query, timestamp and digest separately from replay URL.",
+    "Acquire WARC or independent source bytes; hash separately; verify replay origin and timestamp.",
+    "Compare normalized visible text, DOM and resource manifests; preserve differences by category and negative controls.",
+    "Full pre-registered temporal windows, deduplicate shared Git objects, archive capture clusters and control for event rates.",
+    "Use visual rendering in isolated offline environment with no script execution or external submissions; archive metadata only."
+  ],
+  "rollback": "Review-only isolated branch; retain receipt, append successor on correction; no main merge, no historical changes."
+}
